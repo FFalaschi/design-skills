@@ -1,0 +1,13 @@
+{
+  "name": "figma-annotations",
+  "description": "Review Figma screens and file what's wrong as annotations, then work through the approved annotations and hand each fix back. Eight categories, scope tags, and safe read/write scripts for the Plugin API.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Franco Falaschi",
+    "url": "https://github.com/FFalaschi"
+  },
+  "homepage": "https://github.com/FFalaschi/design-skills",
+  "repository": "https://github.com/FFalaschi/design-skills",
+  "license": "MIT",
+  "keywords": ["figma", "annotations", "design review", "design system"]
+}
